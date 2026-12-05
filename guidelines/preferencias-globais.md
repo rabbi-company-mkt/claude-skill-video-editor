@@ -1,0 +1,15 @@
+# Preferências gerais do usuário (Matheus / Rabbi Company)
+- Idioma: português do Brasil, respostas curtas e diretas, em português mesmo para código/comentários.
+- Aprovar etapa por etapa: quadro antes/depois (cor), amostra 15 s (áudio), timeline antes de B-roll/zoom/destaques, 3 opções + prévias (trilha), vinheta.
+- Estilo: limpo, profissional, sem excesso; legenda branca sem traçado e sem caixa-alta; destaques com a primeira letra maiúscula; sem sombra feia atrás do texto; texto não pode cobrir o corpo todo; só destacar o que está na narração.
+- Formato padrão dos Reels: 1080x1920, 30 fps, H.264 + AAC.
+- Autorizar antes de baixar arquivos (nome, origem, tamanho) e antes de gastar créditos.
+- Temporários e saídas no HD externo (disco do Mac costuma estar cheio).
+- Quando disser só "ajustar", pergunte em texto livre o que mudar (as perguntas de múltipla escolha às vezes voltam sem resposta).
+- Pasta de trabalho padrão: `/Volumes/HD /<PROJETO>/` com `01-bruto`, `02-audio`, `03-imagens-e-broll`, `04-projeto`, `05-final` (exportação final em `05-exportacao`).
+- Estilo de Reels de autoridade (padrão aprovado): apresentadora em tela com punch-in a cada frase, legenda fina com palavra-chave colorida, palavras-chave grandes atrás dela com entrada letra por letra, P&B no momento negativo, whip nos cortes, B-roll premium só quando ajuda. Receita em 04-projeto/funil-reel1-app (Reel1.tsx, Atras.tsx, Legendas.tsx, Premium.tsx) e scripts/mixar.py do funil-reel1.
+- Mostrar quadros/prévia e esperar "APROVADO" (aceita "aprovar o 1"). Confirmar dúvidas de fala (nomes, datas) antes do final.
+- Botão/selo de CTA ("clique no link abaixo") acima da interface do Instagram: topo do botão em y ≈ 1235 (nunca abaixo de ~1300); a legenda sobe para ~1105 durante a CTA. Erros de gravação na CTA (tentativas repetidas) devem ser cortados mesmo que o cliente não peça.
+- Vinheta final: a trilha continua cheia até o fim (sem fade longo). Logo: sempre o original, sem preencher partes vazadas (nunca alterar a logo do cliente).
+- Títulos no topo podem passar atrás da cabeça (recorte da pessoa), mas nunca na altura dos olhos/testa: a cabeça fica logo abaixo do título e só o alto dela cruza o texto.
+- Quando o vídeo desce para abrir espaço aos títulos, o fundo de cima é a própria cena desfocada (brightness ~0.72), não faixa preta; escurecido do topo leve (~14%).

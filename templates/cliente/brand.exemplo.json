@@ -1,0 +1,25 @@
+{
+  "cliente": "Fast Massagem",
+  "segmento": "Franquia de massagem sem hora marcada (bem-estar, recovery e relaxamento)",
+  "origem_dos_dados": "Logotipo oficial vetorial (Logo Fast Vetor.ai), vinheta existente da unidade Anápolis (cores) e escolhas aprovadas pelo cliente. Cores marcadas como 'inferida' devem ser confirmadas com o manual de identidade quando disponível.",
+  "logos": {
+    "vetor_original": "logos/Logo_Fast_Vetor_original.ai",
+    "branca_transparente_png": "logos/logo_fast_branca_alfa_3000.png",
+    "sobre_verde_png": "logos/logo_fast_fundo_verde_1080.png",
+    "observacao": "O PNG transparente foi gerado a partir da renderização do vetor oficial (remoção do fundo verde). Não redesenhar nem distorcer a logo."
+  },
+  "cores": {
+    "verde_escuro": {"hex": "#193A1C", "uso": "fundo da vinheta (topo do degradê)", "fonte": "vinheta Anápolis"},
+    "verde_floresta": {"hex": "#0C1E0F", "uso": "fundo da vinheta (base do degradê)", "fonte": "vinheta Anápolis"},
+    "verde_musgo": {"hex": "#3A483A", "uso": "fundo da página do logotipo oficial", "fonte": "Logo Fast Vetor.ai"},
+    "verde_destaque": {"hex": "#308357", "uso": "verde pedido pelo cliente para textos de destaque (inferida como cor da marca)", "fonte": "pedido do cliente em 24/11/2026"},
+    "branco": {"hex": "#FFFFFF", "uso": "logotipo, textos e legendas"}
+  },
+  "tipografia": {
+    "titulos": "Hagmolya (serifada elegante, instalada no computador do cliente) — destaques e vinheta",
+    "textos": "Intelo ExtraBold (sem serifa) — legendas e rótulos",
+    "observacao": "Fontes inferidas das escolhas do cliente; confirmar com o manual de identidade."
+  },
+  "posicionamento": "Primeira franquia de massagem sem hora marcada do Brasil (fundada em 2023, Goiás). Acessível, rápida, cuidado e bem-estar.",
+  "tom_de_comunicacao": "Acolhedor, elegante e direto; evitar excesso de efeitos."
+}
